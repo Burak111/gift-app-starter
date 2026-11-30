@@ -1,0 +1,25 @@
+{
+  "name": "gift-app-starter",
+  "version": "1.0.0",
+  "description": "Starter template for personalised gift apps (Android, Capacitor): a playful, story-like journey of messages, tasks and a quiz that ends with a real-world surprise.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server www -p 5173 -c-1",
+    "identity": "node scripts/apply-identity.mjs",
+    "sync": "node scripts/apply-identity.mjs && cap sync android",
+    "icons": "npx --yes @capacitor/assets generate --android",
+    "apk": "powershell -ExecutionPolicy Bypass -File build-apk.ps1",
+    "apk:run": "powershell -ExecutionPolicy Bypass -File build-apk.ps1 -Run"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/device": "^8.0.3",
+    "@capacitor/filesystem": "^8.1.6"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3"
+  }
+}
